@@ -10,3 +10,8 @@ xcuserdata/
 # macOS
 .DS_Store
 
+# Local analysis metadata
+.spannercg/
+spannercg.json
+
+
